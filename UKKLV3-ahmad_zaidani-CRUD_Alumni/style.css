@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    /* Mengatur jenis font seluruh halaman */
+    margin: 20px;
+    /* Memberi jarak tepi halaman */
+    background: linear-gradient(135deg, #e20074 0%, #5d1e81 50%, #0b2545 100%);
+    /* Background gradasi warna */
+    background-attachment: fixed;
+    /* Background tidak bergerak saat scroll */
+    background-size: cover;
+    /* Background diperbesar biar menutupi seluruh layar */
+    color: white;
+    /* Warna teks seluruh halaman */
+}
+
+
+table {
+    width: 100%;
+    /* Tabel memenuhi lebar halaman */
+    border-collapse: collapse;
+    /* Menghapus jarak antar garis tabel */
+    margin-top: 20px;
+    /* Jarak atas tabel */
+}
+
+table,
+th,
+td {
+    border: 1px solid #ccc;
+    /* Menambahkan garis tipis di tabel, header, dan sel */
+}
+
+th,
+td {
+    padding: 10px;
+    /* Jarak dalam tiap sel */
+    text-align: left;
+    /* Teks rata kiri */
+}
+
+a {
+    text-decoration: none;
+    /* Menghapus garis bawah link */
+    color: rgb(49, 224, 14);
+    /* Warna teks link */
+    text-align: center;
+    /* Teks link diratakan ke tengah */
+    display: block;
+    /* Biar link bisa dianggap seperti blok */
+}
+
+p {
+    text-align: center;
+    /* Teks paragraf di tengah */
+    display: block;
+    /* Paragraf ditampilkan sebagai blok */
+}
+
+form input,
+form textarea,
+form button {
+    display: block;
+    /* Elemen form ditampilkan satu baris ke bawah */
+    margin-bottom: 10px;
+    /* Jarak bawah tiap elemen */
+    padding: 8px;
+    /* Ruang dalam (padding) */
+    width: 300px;
+    /* Lebar setiap input/textarea/button */
+    text-align: center;
+    /* Teks di dalam input berada di tengah */
+    border-radius: 10px;
+    /* Membuat sudut input membulat */
+    margin-top: auto;
+    /* Margin atas otomatis */
+    margin-left: auto;
+    /* Biar form berada di tengah */
+    margin-right: auto;
+    /* Biar form berada di tengah */
+}
+
+h2 {
+    text-align: center;
+    /* Judul h2 berada di tengah */
+}
+
+button {
+    background-color: lime;
+    /* Warna tombol hijau terang */
+}
